@@ -2,11 +2,11 @@
   "mcpServers": {
     "hcc-patternfly-data-view": {
       "command": "npx",
-      "args": ["@redhat-cloud-services/hcc-pf-mcp"]
+      "args": ["-y", "@redhat-cloud-services/hcc-pf-mcp@0.6.0"]
     },
     "hcc-feo-mcp": {
       "command": "npx",
-      "args": ["@redhat-cloud-services/hcc-feo-mcp"]
+      "args": ["-y", "@redhat-cloud-services/hcc-feo-mcp@0.3.0"]
     }
   }
 }
